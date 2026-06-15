@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./task.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Task Manager</h1>
+
+    <form id="taskForm">
+        <input type="text" id="title" placeholder="Task Title">
+
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <input type="date" id="dueDate">
+
+        <select id="priority">
+            <option value="Low">Low Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="High">High Priority</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+    </form>
+
+    <div class="top-bar">
+        <input type="text" id="search" placeholder="Search Task">
+
+        <select id="filterPriority">
+            <option value="All">All Priority</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+    </div>
+
+    <div id="taskList"></div>
+
+</div>
+
+<script src="task.js"></script>
+</body>
+</html>

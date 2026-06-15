@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    padding:30px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+form{
+    display:grid;
+    gap:12px;
+}
+
+input,
+textarea,
+select{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border-color:#667eea;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#667eea;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    background:#4f62d8;
+}
+
+.top-bar{
+    margin:20px 0;
+    display:flex;
+    gap:10px;
+}
+
+.top-bar input,
+.top-bar select{
+    flex:1;
+}
+
+.task{
+    background:#f8f9ff;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border-left:6px solid #667eea;
+}
+
+.task h3{
+    color:#333;
+    margin-bottom:8px;
+}
+
+.task p{
+    margin:5px 0;
+}
+
+.actions{
+    margin-top:10px;
+}
+
+.edit{
+    background:#28a745;
+}
+
+.delete{
+    background:#dc3545;
+}
+
+.edit:hover{
+    background:#218838;
+}
+
+.delete:hover{
+    background:#c82333;
+}
+
+.priority-high{
+    border-left-color:red;
+}
+
+.priority-medium{
+    border-left-color:orange;
+}
+
+.priority-low{
+    border-left-color:green;
+}
